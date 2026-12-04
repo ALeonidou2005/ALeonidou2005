@@ -11,9 +11,12 @@ I am a Computer Science undergraduate at Rice University with a strong backgroun
 
 ## Relevant Projects
 
-- **Agentic Language Translator - (Claude Code Plugin) - (Two Sigma Internship Project)**  
-  Developed an agentic translator to support an internal data-manipulation language migration during a 10-week Software Engineering Internship at Two Sigma. Built it as a Claude Code plugin using skills, hooks, MCPs, subagents, dynamic workflows, context management, and automated self-improvement feedback loops to improve the translation quality.
-
+- **Vima (** https://vimaplan.com **) - (Website)**  
+  Built a degree planner that helps Rice students choose courses and check prerequisites and requirements. As of now (Dec 2026) Vima is used by 750+ Rice students who collectively planned over 30,000 courses.
+  
+- **Two Sigma SWE Internship Project - (Claude Code Plugin)**  
+  Developed a multi-agent Claude Code plugin to translate workflows from a legacy internal data language to its modern equivalent and published it on the firm’s internal marketplace. Throughout this project I built evaluators to assess and refine each translation and designed a feedback loop that analyzed execution traces across runs to improve the translator itself.
+  
 - **Army Scheduling Project (ASP) – (Desktop Application)**  
   Developed a [C++ scheduling optimization engine](https://github.com/ALeonidou2005/asp-cpp-optimization-engine) using optimized brute-force and simulated annealing with geometric cooling; exported as a DLL and integrated into a Unity-based desktop application with an interactive UI.
 
