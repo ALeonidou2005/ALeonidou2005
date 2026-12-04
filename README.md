@@ -5,9 +5,9 @@ I am a Computer Science undergraduate at Rice University with a strong backgroun
 ## Main Interests
 - Software Development
 - Agentic AI Systems
+- Machine Learning
 - Algorithms & Data Structures
 - Robotics & Embedded Systems
-- Machine Learning
 
 ## Relevant Projects
 
@@ -45,17 +45,16 @@ I am a Computer Science undergraduate at Rice University with a strong backgroun
 
 ## Programming Languages
 
-- **Expert:** C++
-- **Advanced:** C, C#, Python
-- **Intermediate:** Java, Bash, JavaScript, SQL
+- **Expert:** C++, Python
+- **Advanced:** C, C#, Python, Java, Bash
+- **Intermediate:** JavaScript, SQL, Go
 
 ## Currently...
 
 - Studying Computer Science at Rice University.
-- Working as COO at LIVIA, a startup I co-founded.
 - Building tools for high-frequency radars in the Rice Everitt Research Lab.
-- Working on robotics perception in the Rice Kavraki Lab.
-- Exploring Agentic AI Systems & Machine Learning
+- Maintaining and improving Vima.
+- Taking a deep dive into the world of Agentic AI & Machine Learning.
 
 ## How to reach me
 
