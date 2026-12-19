@@ -35,7 +35,7 @@ I am a Computer Science undergraduate at Rice University with a strong backgroun
 - **Robotex Maze Solver – (Robotics)**  
   Developed an optimized [maze-solving flood-fill based algorithm](https://github.com/ALeonidou2005/robotex-maze-solver), in C, for autonomous maze solving for the Cyprus Robotex Competition.
 
-## Relevant Awards
+## Relevant Achievements
 
 - 🏅 **IOI Honorable Mention**, International Olympiad in Informatics (IOI 2024)
 - 🥉 **3rd place nationally**, Cyprus Olympiad in Informatics (COI 2023, 2024)
@@ -52,7 +52,7 @@ I am a Computer Science undergraduate at Rice University with a strong backgroun
 ## Currently...
 
 - Studying Computer Science at Rice University.
-- Building tools for high-frequency radars in the Rice Everitt Research Lab.
+- Building software tools for high-frequency radars in the Rice Everitt Research Lab.
 - Maintaining and improving Vima.
 - Taking a deep dive into the world of Agentic AI & Machine Learning.
 
