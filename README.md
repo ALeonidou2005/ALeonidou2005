@@ -12,7 +12,7 @@ I am a Computer Science undergraduate at Rice University with a strong backgroun
 ## Relevant Projects
 
 - **Vima (** https://vimaplan.com **) - (Website)**  
-  Built a degree planner that helps Rice students choose courses and check prerequisites and requirements. As of now (Dec 2026) Vima is used by 750+ Rice students who collectively planned over 30,000 courses.
+  Built a degree planner that helps Rice students choose courses and check prerequisites and requirements. As of now (Dec 2026) Vima is used by 800+ Rice students who collectively planned over 30,000 courses.
   
 - **Two Sigma SWE Internship Project - (Claude Code Plugin)**  
   Developed a multi-agent Claude Code plugin to translate workflows from a legacy internal data language to its modern equivalent and published it on the firm’s internal marketplace. Throughout this project I built evaluators to assess and refine each translation and designed a feedback loop that analyzed execution traces across runs to improve the translator itself.
