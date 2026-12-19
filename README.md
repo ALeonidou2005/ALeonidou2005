@@ -45,7 +45,7 @@ I am a Computer Science undergraduate at Rice University with a strong backgroun
 
 ## Programming Languages
 
-- **Expert:** C++, Python
+- **Expert:** C++
 - **Advanced:** C, C#, Python, Java, Bash
 - **Intermediate:** JavaScript, SQL, Go
 
