@@ -26,6 +26,9 @@ I am a Computer Science undergraduate at Rice University with a strong backgroun
 - **MaClock & Bounce-Run – (Published Apps)**  
   Developed, published and maintained a macOS utility app and mobile game, using Unity (C#). Reached 2,500+ total downloads across the App Store and Google Play.
 
+- **Christmas Tree Farm – (Olympiad in Informatics Problem-Setting)**
+  Designed, [Christmas Tree Farm](https://github.com/ALeonidou2005/COI-2027-treefarm-problemsetting), a competitive programming problem for the Cyprus Olympiad in Informatics (COI) 2027 Round A.
+
 - **GPT-7 – (Olympiad in Informatics Problem-Setting)**  
   Designed, [GPT-7](https://github.com/ALeonidou2005/COI-2026-gpt7-problemsetting), a competitive programming problem for the Cyprus Olympiad in Informatics (COI) 2026 Round A.
 
